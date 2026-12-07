@@ -696,6 +696,8 @@ fieldset.field{border:0;padding:0;margin:0}
 .cr.wait{color:#6A6A6A}
 .cap{display:block;width:100%;height:auto;border-radius:var(--r)}
 .slot2{display:flex;align-items:center;justify-content:center;min-height:200px;border:1px dashed #4A4A4A;color:#7A7A7A;font-size:.9375rem}
+/* 신청 완료 화면: 빈 신청 폼이 차지하던 자리 없앰 */
+.modal-panel:has(> .step.on) > .apply{display:none}
 </style>
 <!-- Meta Pixel — 병원 랜딩과 같은 픽셀(3961493720822898). 병원 광고 최적화와 섞이지 않게 표준 이벤트(PageView·Lead)는 쓰지 않고 Flo* 맞춤 이벤트만 쏜다. -->
 <script>
