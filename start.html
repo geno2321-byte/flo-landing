@@ -1021,6 +1021,39 @@ fbq('trackCustom','FloView');
             <input id="f-area" name="area" type="text" placeholder="시 단위까지 적어주세요" required>
           </div>
 
+          <fieldset class="field">
+            <legend>직원 수 (대표 포함) <i>*</i></legend>
+            <div class="opts">
+              <label class="opt"><input type="radio" name="staff" value="1명" required><span><b>1명</b></span></label>
+              <label class="opt"><input type="radio" name="staff" value="2~4명"><span><b>2~4명</b></span></label>
+              <label class="opt"><input type="radio" name="staff" value="5~9명"><span><b>5~9명</b></span></label>
+              <label class="opt"><input type="radio" name="staff" value="10~29명"><span><b>10~29명</b></span></label>
+              <label class="opt"><input type="radio" name="staff" value="30명 이상"><span><b>30명 이상</b></span></label>
+            </div>
+          </fieldset>
+
+          <fieldset class="field">
+            <legend>연 매출 <i>*</i></legend>
+            <div class="opts">
+              <label class="opt"><input type="radio" name="revenue" value="아직 매출 없음" required><span><b>아직 매출 없음</b></span></label>
+              <label class="opt"><input type="radio" name="revenue" value="1억 원 미만"><span><b>1억 원 미만</b></span></label>
+              <label class="opt"><input type="radio" name="revenue" value="1억 원 이상 ~ 4억 원 미만"><span><b>1억 원 이상 ~ 4억 원 미만</b></span></label>
+              <label class="opt"><input type="radio" name="revenue" value="4억 원 이상 ~ 10억 원 미만"><span><b>4억 원 이상 ~ 10억 원 미만</b></span></label>
+              <label class="opt"><input type="radio" name="revenue" value="10억 원 이상"><span><b>10억 원 이상</b></span></label>
+            </div>
+          </fieldset>
+
+          <fieldset class="field">
+            <legend>직책 <i>*</i></legend>
+            <div class="opts">
+              <label class="opt"><input type="radio" name="role" value="대표·원장" required><span><b>대표·원장</b></span></label>
+              <label class="opt"><input type="radio" name="role" value="임원"><span><b>임원</b></span></label>
+              <label class="opt"><input type="radio" name="role" value="마케팅 담당자"><span><b>마케팅 담당자</b></span></label>
+              <label class="opt"><input type="radio" name="role" value="직원"><span><b>직원</b></span></label>
+              <label class="opt"><input type="radio" name="role" value="기타"><span><b>기타</b></span></label>
+            </div>
+          </fieldset>
+
           <div class="field">
             <label for="f-tel">연락처 <i>*</i></label>
             <input id="f-tel" name="tel" type="tel" inputmode="numeric" placeholder="010-0000-0000" required>
@@ -1357,7 +1390,7 @@ fbq('trackCustom','FloView');
   })();
 
   var APPLY_FIELDS = ['src','from','stage','name','biz_name','tel','email','url','blog','insta','place',
-                      'goal','goal_etc','biz','area','etc','memo','agree'];
+                      'goal','goal_etc','biz','area','etc','memo','agree','staff','revenue','role'];
   var QUIZ_FIELDS = ['q1','q2','q3','q4','q5','q6'];
 
   function collect(names, type){
